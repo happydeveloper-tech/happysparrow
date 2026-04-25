@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sushil Kumar | Entrepreneur</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#0d0d0d;
+    color:white;
+}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 40px;
+    background:#000;
+}
+nav h2{
+    color:#ff7b00;
+}
+
+/* HERO */
+.hero{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    align-items:center;
+    padding:60px 40px;
+    background: radial-gradient(circle at right, #1a1a1a, #000);
+}
+
+.hero-text{
+    max-width:500px;
+}
+
+.hero-text h1{
+    font-size:40px;
+    margin:10px 0;
+}
+
+.hero-text span{
+    color:#ff7b00;
+}
+
+.hero-image img{
+    width:300px;
+    border-radius:20px;
+    box-shadow:0 0 40px rgba(255,123,0,0.4);
+}
+
+/* BUTTONS */
+.btn{
+    padding:12px 20px;
+    background:#ff7b00;
+    border:none;
+    color:white;
+    margin:10px 5px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* SECTION */
+.section{
+    padding:40px;
+}
+
+.card{
+    background:#1a1a1a;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:20px;
+    box-shadow:0 0 10px rgba(255,123,0,0.2);
+}
+
+/* FLEX */
+.flex{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.flex .card{
+    flex:1;
+}
+
+/* STATS */
+.stats{
+    display:flex;
+    justify-content:space-around;
+    padding:30px;
+    background:#111;
+    text-align:center;
+}
+
+.stats h2{
+    color:#ff7b00;
+}
+
+/* FORM */
+input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border-radius:5px;
+    border:none;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#000;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h2>Sushil Kumar</h2>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+
+    <div class="hero-text">
+        <p>Entrepreneur • Digital Strategist • Wealth Builder</p>
+        <h1>Building Today For a <span>Bigger Tomorrow</span></h1>
+        <p>I help people build scalable online income systems.</p>
+
+        <button class="btn" onclick="sendWhatsApp()">🚀 Work With Me</button>
+        <button class="btn" onclick="window.open('Mail:skumarpandey880@gmail.com')">📞 mail</button>
+        <button class="btn" onclick="window.open('https://www.linkedin.com/in/drx-sushil-k-385196257')">🔗 LinkedIn</button>
+    </div>
+
+    <div class="hero-image">
+
+
+	<img src="https://drive.google.com/uc?export=view&id=1aLnYB7qg-FdAKA_FVxij0lPsx25-i-l6" 
+     alt="Sushil Kumar"
+     style="width:300px; border-radius:20px;">
+
+
+</div>
+
+<!-- ABOUT -->
+<div class="section">
+    <div class="flex">
+
+        <div class="card">
+            <h2>About Me</h2>
+            <p>I am Sushil Kumar, focused on building high-income digital systems and scalable businesses.</p>
+        </div>
+
+        <div class="card">
+            <h2>My Mission</h2>
+            <p>To create automated income systems and help people achieve financial independence.</p>
+        </div>
+
+        <div class="card">
+            <h2>What I Do</h2>
+            <ul>
+                <li>Affiliate Marketing</li>
+                <li>Personal Branding</li>
+                <li>Automation Systems</li>
+                <li>High-Ticket Funnels</li>
+            </ul>
+        </div>
+
+    </div>
+</div>
+
+<!-- STATS -->
+<div class="stats">
+    <div>
+        <h2>3+</h2>
+        <p>Businesses</p>
+    </div>
+    <div>
+        <h2>10K+</h2>
+        <p>Audience Goal</p>
+    </div>
+    <div>
+        <h2>1M+</h2>
+        <p>Vision</p>
+    </div>
+</div>
+
+<!-- LEAD FORM -->
+<div class="section">
+    <div class="card">
+        <h2>Apply to Work With Me</h2>
+
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="text" id="goal" placeholder="Your Goal (Earn / Business / Growth)">
+
+        <button class="btn" onclick="sendWhatsApp()">Submit & Connect</button>
+    </div>
+</div>
+
+<!-- CONTACT -->
+<div class="section">
+    <div class="card" style="text-align:center;">
+        <h2>Direct Contact</h2>
+        <p>📞 919122775716</p>
+   <button class="btn" onclick="window.open('https://wa.me/918674811074')">
+            💬 WhatsApp Now
+        </button>
+
+        
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Sushil Kumar | All Rights Reserved</p>
+</footer>
+
+<script>
+function sendWhatsApp(){
+    let name = document.getElementById("name").value;
+    let goal = document.getElementById("goal").value;
+
+    let msg = `Hi Sushil, I am ${name}. My goal is ${goal}. I want to work with you.`;
+
+    let url = "https://wa.me/919122775716?text=" + encodeURIComponent(msg);
+
+    window.open(url, '_blank');
+}
+</script>
+
+</body>
+</html>
